@@ -1,9 +1,25 @@
+# Software Engineer Portfolio
 
-  # Software Engineer Portfolio Website
+Personal portfolio website built with React, TypeScript, and Vite.
 
-  ## Running the code
+## Tech Stack
 
-  Run `npm i` to install the dependencies.
+- React 18 + TypeScript
+- Vite
+- Tailwind CSS + Radix UI
 
-  Run `npm run dev` to start the development server.
-  
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+| Command          | Description               |
+| ---------------- | ------------------------- |
+| `npm run dev`    | Start development server  |
+| `npm run build`  | Build for production      |
+| `npm run lint`   | Run ESLint                |
+| `npm run format` | Format code with Prettier |
